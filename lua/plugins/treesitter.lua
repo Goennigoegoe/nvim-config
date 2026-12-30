@@ -16,6 +16,6 @@ return {
 			install_dir = vim.fn.stdpath("data") .. "/site"
 		})
 
-		vim.treesitter.language.register("c", "lua", "c++")
+		vim.treesitter.language.register("c", "lua", "c++", "cpp")
 	end
 }
