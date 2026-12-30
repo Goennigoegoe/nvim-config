@@ -10,3 +10,5 @@ map("n", "<S-tab>", "<cmd>BufferLineCyclePrev<CR>", { desc = "go to previous buf
 map("n", "<leader>x", function()
 	require("bufdelete").bufdelete(0)
 end, { desc = "close current buffer" })
+
+map("n", "<Esc>", "<cmd>noh<CR>", { desc = "clear search highlights" })

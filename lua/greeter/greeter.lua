@@ -96,6 +96,10 @@ function greeter.start(on_vimenter, conf)
 	vim.api.nvim_buf_set_lines(0, 0, -1, false, logo_centered);
 
     set_opt("modifiable", false, { buf = 0 })
+	vim.bo[buffer].buftype = "nofile"
+	vim.bo[buffer].bufhidden = "wipe"
+	vim.bo[buffer].swapfile = false
+	vim.bo[buffer].modified = false
 end
 
 function greeter.setup()
