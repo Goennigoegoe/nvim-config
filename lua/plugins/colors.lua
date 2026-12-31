@@ -12,7 +12,7 @@ return {
 			"nvim-tree/nvim-web-devicons"
 		},
 		opts = {
-			theme = "kanagawa",
+			theme = "gruvbox",
 			sections = {
 				lualine_a = { "mode" },
 				lualine_b = { "filename" },
