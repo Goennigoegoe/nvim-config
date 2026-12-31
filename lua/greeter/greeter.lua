@@ -89,7 +89,7 @@ function greeter.start(on_vimenter, conf)
 	local width = string.len(logo_lines[1]);
 	local offset = horizontal_middle - (width * 0.5);
 	for linenr, line in ipairs(logo_lines) do
-		logo_centered[linenr] = string.format("%-" .. (offset - 5) .. "s %s", " ", line);
+		logo_centered[linenr] = string.format("%-" .. (offset - 1) .. "s %s", " ", line);
 	end
 
 	--vim.api.nvim_buf_add_highlight(0, 0, -1, linenr, offset, -1)
